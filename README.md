@@ -16,8 +16,9 @@ Get the latest version from the [releases page](https://github.com/lperng/myphot
 | File ending in | For |
 | --- | --- |
 | `mac-arm64.dmg` | Macs with Apple silicon (M1 and later) |
-| `mac-x64.dmg` | Macs with an Intel processor |
 | `windows-x64-setup.exe` | Windows, 64-bit |
+
+Intel Macs aren't supported.
 
 ## Opening it the first time
 
