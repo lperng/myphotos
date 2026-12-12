@@ -6,7 +6,8 @@ A photo library for macOS and Windows that works with the folders you already ha
 - Search by file name, folder, date or camera
 - Organize with favorites and albums
 - Opens JPEG, PNG, WebP, HEIC and GIF
-- Works offline. Your photos stay on your computer.
+- Your photos stay on your computer, and everything works offline
+- Asks GitHub for a newer version when it opens, and offers to upgrade. Nothing about your photos is sent, and you can turn this off in Settings.
 
 ## Download
 
